@@ -3,7 +3,7 @@
 
 **Full-Stack Developer** · Lund, Sweden
 
-Full-stack developer with a Higher Vocational Education Diploma (2023). Since graduating, has built personal projects daily, using AI as a coding assistant.
+Full-stack developer with a Higher Vocational Education Diploma (2023). Building personal projects daily since graduating, using AI as a coding assistant.
 
 ## Skills
 

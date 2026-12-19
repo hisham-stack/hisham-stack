@@ -3,13 +3,13 @@
 
 **Full-Stack Developer** · Lund, Sweden
 
-Full-stack developer with a Higher Vocational Education Diploma (2023). Building personal projects daily since graduating, using AI as a coding assistant.
+Full-stack developer with a Higher Vocational Education Diploma, and three years' earlier experience translating paper-based workflows into specifications for information systems.
 
 ## Skills
 
-**Used at work and in internships:** Go, REST API design, PostgreSQL, SQL, Git, Requirements analysis
+**Used at work and in internships:** REST APIs, SQL, Git, Requirements analysis
 
-**Studied:** Java, Java Spring, JavaScript (ES6+), React, Node.js, MongoDB, Docker, Jest, OWASP Top 10, Scrum
+**Studied:** Java, Java Spring, JavaScript (ES6+), React, Node.js, MongoDB, Jest, OWASP Top 10, Scrum
 
 ## Contact
 
